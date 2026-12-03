@@ -92,3 +92,62 @@ Note: These definitions are proposed assumptions and require Finance approval.
 - Initial implementation is for portfolio demonstration.
 - No production customer data will be used.
 - Cloud resources will be created only with authorized access.
+  
+## 10. Project Scope
+
+### In Scope
+- POS, Excel and legacy sales data ingestion.
+- Data cleaning and standardization.
+- Bronze, Silver and Gold data layers.
+- Governed semantic model.
+- Power BI dashboards.
+- AI-powered business assistant.
+- Data quality, security and AI evaluation.
+
+### Out of Scope
+- Integration with live production POS systems.
+- Processing actual customer payments.
+- Production deployment.
+- Use of confidential customer or employee data.
+- Autonomous financial transactions.
+
+## 11. Business Metric Clarifications
+
+The following decisions require Finance stakeholder validation:
+
+- Whether sales figures include or exclude taxes.
+- How cancelled and voided transactions are handled.
+- How returns are attributed to reporting periods.
+- How discounts and promotional offers are calculated.
+- How financial reporting periods are defined.
+- Whether Net Profit includes operating expenses beyond COGS.
+
+## 12. Risks and Dependencies
+
+| Risk / Dependency | Business Impact | Proposed Mitigation |
+|---|---|---|
+| Inconsistent source formats | Incorrect reporting | Standardize source schemas |
+| Poor data quality | Unreliable KPIs | Implement validation rules |
+| Conflicting KPI definitions | Inconsistent financial reporting | Obtain Finance approval |
+| Fabric trial limitations | Development interruptions | Monitor capacity and usage |
+| AI-generated unsupported answers | Misleading business decisions | Ground and evaluate AI responses |
+| Incorrect access permissions | Unauthorized data exposure | Test access controls |
+
+## 13. Project Constraints
+
+- Synthetic datasets will be used.
+- Implementation is for portfolio demonstration.
+- Cloud resources will be created only with authorized access.
+- Trial capacity and service availability may limit implementation.
+- No production customer or confidential company data will be used.
+
+## 14. Approval Status
+
+| Stakeholder | Status |
+|---|---|
+| Business Sponsor | Pending |
+| Finance | Pending |
+| Operations | Pending |
+| Technical Review | Pending |
+
+Document Status: Draft – Pending Business Validation.
